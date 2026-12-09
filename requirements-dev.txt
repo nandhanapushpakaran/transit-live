@@ -1,0 +1,6 @@
+-r requirements.txt
+pytest>=8
+httpx>=0.27
+websockets>=12
+playwright>=1.48
+pillow>=10

@@ -1,0 +1,214 @@
+{
+  "url": "http://localhost:8000",
+  "generated": "2026-12-05 03:05:35",
+  "thresholds": {
+    "A_latency_p95_ms": 500,
+    "A_delivery_ratio_min": 0.95,
+    "B_offline_shell_load": true,
+    "B_detect_offline_max_ms": 2000,
+    "B_reconnect_max_ms": 5000,
+    "B_detect_stall_max_ms": 7000,
+    "C_installability_errors": 0,
+    "D_devices_pass_ratio": 1.0
+  },
+  "browser": "chromium 158.0.8127.88",
+  "A_normal": {
+    "seconds": 30,
+    "frames_rendered": 30,
+    "delivery_ratio": 1.0,
+    "browser_latency_ms": {
+      "n": 30,
+      "mean": 0.7,
+      "p50": 0.8,
+      "p95": 1.3,
+      "max": 1.6
+    },
+    "ws_rtt_ms": {
+      "n": 6,
+      "mean": 1.0,
+      "p50": 0.8,
+      "p95": 1.5,
+      "max": 1.5
+    },
+    "markers_on_map": 9,
+    "vehicles_on_server": 9,
+    "service_worker_controlling": true,
+    "pass": true
+  },
+  "C_install": {
+    "installability_errors": [],
+    "manifest_errors": [],
+    "manifest_url": "http://localhost:8000/manifest.webmanifest",
+    "name": "Transit Live — Real-Time Bus Tracking",
+    "display": "standalone",
+    "start_url": "/?source=pwa",
+    "icons": [
+      "192x192 any",
+      "512x512 any",
+      "512x512 maskable"
+    ],
+    "beforeinstallprompt_fired": false,
+    "pass": true
+  },
+  "B_offline": {
+    "B1_offline_reload": {
+      "title": "Transit Live — Real-Time Bus Tracking",
+      "ui_mode": "offline",
+      "routes_drawn": 3,
+      "stops_drawn": 18,
+      "bus_markers": 9,
+      "restored_last_positions": true,
+      "stale_style_applied": true,
+      "banner": "You are offline. Bus positions are from 3:06:05 AM. The timetable still works.",
+      "network_source": "cache",
+      "timetable_source": "cache",
+      "timetable_rows": 2,
+      "timetable_example": "1→ Jugla05:39 · 05:49 · 05:59",
+      "sw_cache_stats": {
+        "version": "v1",
+        "hits": 7,
+        "misses": 24,
+        "fallbacks": 2,
+        "network": 0,
+        "failures": 24,
+        "byStrategy": {
+          "stale-while-revalidate": {
+            "hits": 7,
+            "misses": 0,
+            "fallbacks": 0,
+            "network": 0,
+            "failures": 0
+          },
+          "cache-first-tiles": {
+            "hits": 0,
+            "misses": 24,
+            "fallbacks": 0,
+            "network": 0,
+            "failures": 24
+          },
+          "network-first": {
+            "hits": 0,
+            "misses": 0,
+            "fallbacks": 2,
+            "network": 0,
+            "failures": 0
+          }
+        },
+        "cacheEntries": {
+          "shell-v1": 8,
+          "data-v1": 2,
+          "tiles-v1": 0
+        }
+      },
+      "reload_ms": 102,
+      "pass": true
+    },
+    "B2_offline_injector": {
+      "cycles": 5,
+      "detect_offline_ms": {
+        "n": 5,
+        "mean": 6.9,
+        "p50": 6.1,
+        "p95": 10.5,
+        "max": 10.5
+      },
+      "reconnect_ms": {
+        "n": 5,
+        "mean": 17.1,
+        "p50": 13.5,
+        "p95": 27.3,
+        "max": 27.3
+      },
+      "raw_detect_ms": [
+        6,
+        5,
+        8,
+        10,
+        5
+      ],
+      "raw_reconnect_ms": [
+        13,
+        22,
+        10,
+        12,
+        27
+      ],
+      "pass": true
+    },
+    "B3_silent_stall": {
+      "detect_stall_ms": 4358,
+      "recover_ms": 1027,
+      "pass": true
+    },
+    "pass": true
+  },
+  "D_cross_device": {
+    "devices": {
+      "chromium": {
+        "Desktop Chrome": {
+          "engine": "chromium",
+          "viewport": "1280x720",
+          "horizontal_overflow": false,
+          "map_height_ratio": 0.88,
+          "sheet_within_viewport": true,
+          "bus_markers": 9,
+          "service_worker": true,
+          "ios_install_hint_shown": false,
+          "screenshot": "D_chromium_Desktop_Chrome.png",
+          "pass": true
+        },
+        "Pixel 7": {
+          "engine": "chromium",
+          "viewport": "412x839",
+          "horizontal_overflow": false,
+          "map_height_ratio": 0.89,
+          "sheet_within_viewport": true,
+          "bus_markers": 9,
+          "service_worker": true,
+          "ios_install_hint_shown": false,
+          "screenshot": "D_chromium_Pixel_7.png",
+          "pass": true
+        },
+        "iPhone 14": {
+          "engine": "chromium",
+          "viewport": "390x664",
+          "horizontal_overflow": false,
+          "map_height_ratio": 0.87,
+          "sheet_within_viewport": true,
+          "bus_markers": 9,
+          "service_worker": true,
+          "ios_install_hint_shown": false,
+          "screenshot": "D_chromium_iPhone_14.png",
+          "pass": true
+        },
+        "Galaxy Tab S4": {
+          "engine": "chromium",
+          "viewport": "712x1138",
+          "horizontal_overflow": false,
+          "map_height_ratio": 0.92,
+          "sheet_within_viewport": true,
+          "bus_markers": 9,
+          "service_worker": true,
+          "ios_install_hint_shown": false,
+          "screenshot": "D_chromium_Galaxy_Tab_S4.png",
+          "pass": true
+        }
+      },
+      "firefox": {
+        "skipped": "BrowserType.launch: Executable doesn't exist at /opt/pw-browsers/firefox-1543/firefox/firefox"
+      },
+      "webkit": {
+        "skipped": "BrowserType.launch: Executable doesn't exist at /opt/pw-browsers/webkit-2359/pw_run.sh"
+      }
+    },
+    "pass_ratio": 1.0,
+    "pass": true
+  },
+  "verdict": {
+    "A_normal": true,
+    "B_offline": true,
+    "C_install": true,
+    "D_cross_device": true
+  },
+  "hypothesis_supported": true
+}
