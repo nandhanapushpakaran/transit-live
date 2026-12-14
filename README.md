@@ -6,6 +6,8 @@ tools for Objective 3 (real-time streaming, offline fallback, cross-device insta
 
 ## Live demo
 
+Live:https://transit-live.onrender.com/
+
 Deployed on Render from this repository (see `render.yaml`). Open the link on a phone, tap **Install app**
 (Android) or Share → Add to Home Screen (iPhone), then switch on airplane mode and reopen it.
 The free plan sleeps when idle; the first visit can take about a minute.
@@ -113,7 +115,7 @@ show the map, but offline mode and installation will not work. Options:
 2. **HTTPS tunnel (Android and iPhone):** `cloudflared tunnel --url http://localhost:8000` (or ngrok) gives a public `https://` address.
 3. **Local certificate:** create one with `mkcert`, then run `uvicorn app.main:app --host 0.0.0.0 --ssl-keyfile key.pem --ssl-certfile cert.pem`.
 
-Manual cross-device checklist for Chapter 3 (fill in with real devices):
+Manual cross-device checklist for Chapter 3:
 
 | Device / browser | Map + live buses | Offline reload | Install | Notes |
 |---|---|---|---|---|
