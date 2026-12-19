@@ -1,0 +1,84 @@
+{
+  "server": {
+    "status": "ok",
+    "source": "schedule",
+    "live": false,
+    "vehicles": 276,
+    "tick_s": 5.0,
+    "data": "R\u012bgas satiksme GTFS, data.gov.lv, CC0",
+    "data_month": "2026-11"
+  },
+  "server_metrics": {
+    "uptime_s": 97.5,
+    "active_clients": 0,
+    "connections_total": 41,
+    "frames_broadcast": 20,
+    "messages_sent": 246,
+    "bytes_sent": 2701162,
+    "frames_dropped": 0,
+    "poll_requests": 60,
+    "client_reported_latency_ms": {
+      "n": 0
+    },
+    "client_reported_rtt_ms": {
+      "n": 0
+    }
+  },
+  "results": [
+    {
+      "mode": "websocket",
+      "clients": 1,
+      "interval_s": null,
+      "duration_s": 30.0,
+      "latency_ms": {
+        "n": 6,
+        "mean": 1.51,
+        "p50": 1.51,
+        "p95": 1.85,
+        "p99": 1.85,
+        "max": 1.85
+      },
+      "mean_data_age_on_screen_ms": 2501.5,
+      "delivery_ratio": 1.0,
+      "bytes_per_client_per_min": 94964,
+      "requests_per_client_per_min": 0
+    },
+    {
+      "mode": "websocket",
+      "clients": 40,
+      "interval_s": null,
+      "duration_s": 30.0,
+      "latency_ms": {
+        "n": 240,
+        "mean": 7.4,
+        "p50": 7.04,
+        "p95": 13.54,
+        "p99": 17.49,
+        "max": 18.33
+      },
+      "mean_data_age_on_screen_ms": 2507.3,
+      "delivery_ratio": 1.0,
+      "bytes_per_client_per_min": 132684,
+      "requests_per_client_per_min": 0
+    },
+    {
+      "mode": "polling",
+      "clients": 10,
+      "interval_s": 5.0,
+      "duration_s": 30.0,
+      "latency_ms": {
+        "n": 60,
+        "mean": 2677.5,
+        "p50": 2924.93,
+        "p95": 4928.19,
+        "p99": 4930.21,
+        "max": 4930.21
+      },
+      "mean_data_age_on_screen_ms": 5176.5,
+      "delivery_ratio": null,
+      "bytes_per_client_per_min": 330548,
+      "requests_per_client_per_min": 12.0
+    }
+  ],
+  "generated": "2026-12-17 06:17:16"
+}

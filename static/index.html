@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Transit Live — Riga public transport</title>
+  <meta name="description" content="Progressive Web App prototype for real-time public transport tracking with offline support.">
+  <meta name="theme-color" content="#12355b">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="icon" href="/static/icons/icon-192.png" type="image/png">
+  <link rel="apple-touch-icon" href="/static/icons/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Transit Live">
+  <link rel="stylesheet" href="/static/vendor/leaflet/leaflet.css">
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <img src="/static/icons/icon-192.png" alt="" width="28" height="28">
+      <span>Transit Live</span>
+    </div>
+    <div class="status" id="status" data-mode="connecting" role="status" aria-live="polite">
+      <span class="dot"></span><span id="status-text">Connecting…</span>
+    </div>
+    <button id="install" class="install" hidden>Install app</button>
+  </header>
+
+  <nav class="chips" id="chips" aria-label="Filter lines"></nav>
+
+  <div id="banner" class="banner" hidden></div>
+
+  <main id="map" aria-label="Map of Riga public transport"></main>
+
+  <div class="meta" id="meta">
+    <span id="updated">No data yet</span>
+    <span id="latency"></span>
+  </div>
+
+  <section id="sheet" class="sheet" hidden aria-live="polite">
+    <button class="close" id="sheet-close" aria-label="Close">×</button>
+    <h2 id="sheet-title"></h2>
+    <div id="sheet-lines" class="sheet-lines"></div>
+    <h3>Live arrivals</h3>
+    <ul id="arrivals" class="list"></ul>
+    <h3>Timetable — next departures</h3>
+    <ul id="timetable" class="list"></ul>
+  </section>
+
+  <div id="ios-hint" class="ios-hint" hidden>
+    To install: tap <strong>Share</strong> then <strong>Add to Home Screen</strong>.
+    <button id="ios-hint-close" aria-label="Dismiss">×</button>
+  </div>
+
+  <script src="/static/vendor/leaflet/leaflet.js"></script>
+  <script src="/static/app.js"></script>
+</body>
+</html>

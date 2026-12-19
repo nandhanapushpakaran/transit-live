@@ -1,0 +1,170 @@
+{
+  "server": {
+    "status": "ok",
+    "vehicles": 9,
+    "tick_s": 1.0
+  },
+  "server_metrics": {
+    "uptime_s": 249.9,
+    "active_clients": 0,
+    "connections_total": 101,
+    "frames_broadcast": 250,
+    "messages_sent": 3030,
+    "bytes_sent": 4626172,
+    "frames_dropped": 0,
+    "poll_requests": 510,
+    "client_reported_latency_ms": {
+      "n": 0
+    },
+    "client_reported_rtt_ms": {
+      "n": 0
+    }
+  },
+  "results": [
+    {
+      "mode": "websocket",
+      "clients": 1,
+      "interval_s": null,
+      "duration_s": 30,
+      "latency_ms": {
+        "n": 30,
+        "mean": 0.6,
+        "p50": 0.57,
+        "p95": 0.78,
+        "p99": 1.17,
+        "max": 1.17
+      },
+      "mean_data_age_on_screen_ms": 500.6,
+      "delivery_ratio": 1.0,
+      "bytes_per_client_per_min": 90864,
+      "requests_per_client_per_min": 0
+    },
+    {
+      "mode": "websocket",
+      "clients": 10,
+      "interval_s": null,
+      "duration_s": 30,
+      "latency_ms": {
+        "n": 300,
+        "mean": 0.93,
+        "p50": 0.93,
+        "p95": 1.31,
+        "p99": 1.46,
+        "max": 1.49
+      },
+      "mean_data_age_on_screen_ms": 500.9,
+      "delivery_ratio": 1.0,
+      "bytes_per_client_per_min": 91112,
+      "requests_per_client_per_min": 0
+    },
+    {
+      "mode": "websocket",
+      "clients": 20,
+      "interval_s": null,
+      "duration_s": 30,
+      "latency_ms": {
+        "n": 600,
+        "mean": 1.26,
+        "p50": 1.26,
+        "p95": 1.94,
+        "p99": 2.28,
+        "max": 2.41
+      },
+      "mean_data_age_on_screen_ms": 501.3,
+      "delivery_ratio": 1.0,
+      "bytes_per_client_per_min": 90878,
+      "requests_per_client_per_min": 0
+    },
+    {
+      "mode": "websocket",
+      "clients": 30,
+      "interval_s": null,
+      "duration_s": 30,
+      "latency_ms": {
+        "n": 900,
+        "mean": 1.81,
+        "p50": 1.8,
+        "p95": 2.87,
+        "p99": 3.2,
+        "max": 3.56
+      },
+      "mean_data_age_on_screen_ms": 501.8,
+      "delivery_ratio": 1.0,
+      "bytes_per_client_per_min": 91328,
+      "requests_per_client_per_min": 0
+    },
+    {
+      "mode": "websocket",
+      "clients": 40,
+      "interval_s": null,
+      "duration_s": 30,
+      "latency_ms": {
+        "n": 1200,
+        "mean": 2.1,
+        "p50": 2.06,
+        "p95": 3.56,
+        "p99": 4.01,
+        "max": 4.15
+      },
+      "mean_data_age_on_screen_ms": 502.1,
+      "delivery_ratio": 1.0,
+      "bytes_per_client_per_min": 92324,
+      "requests_per_client_per_min": 0
+    },
+    {
+      "mode": "polling",
+      "clients": 10,
+      "interval_s": 1,
+      "duration_s": 30,
+      "latency_ms": {
+        "n": 300,
+        "mean": 475.28,
+        "p50": 513.85,
+        "p95": 927.25,
+        "p99": 937.39,
+        "max": 938.27
+      },
+      "mean_data_age_on_screen_ms": 974.6,
+      "delivery_ratio": null,
+      "bytes_per_client_per_min": 106278,
+      "requests_per_client_per_min": 60.0
+    },
+    {
+      "mode": "polling",
+      "clients": 10,
+      "interval_s": 2,
+      "duration_s": 30,
+      "latency_ms": {
+        "n": 150,
+        "mean": 455.42,
+        "p50": 456.57,
+        "p95": 858.68,
+        "p99": 860.47,
+        "max": 862.08
+      },
+      "mean_data_age_on_screen_ms": 1454.9,
+      "delivery_ratio": null,
+      "bytes_per_client_per_min": 53096,
+      "requests_per_client_per_min": 30.0
+    },
+    {
+      "mode": "polling",
+      "clients": 10,
+      "interval_s": 5,
+      "duration_s": 30,
+      "latency_ms": {
+        "n": 60,
+        "mean": 525.12,
+        "p50": 771.47,
+        "p95": 778.05,
+        "p99": 780.42,
+        "max": 780.42
+      },
+      "mean_data_age_on_screen_ms": 3024.8,
+      "delivery_ratio": null,
+      "bytes_per_client_per_min": 21252,
+      "requests_per_client_per_min": 12.0
+    }
+  ],
+  "generated": "2026-12-14 07:44:12"
+}
